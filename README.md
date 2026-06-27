@@ -1,6 +1,8 @@
 # 💫 About Me:
 I'm Tushar Patil, a B.Tech Computer Science & Engineering (Data Science) student passionate about software development and problem-solving. I enjoy building full-stack web applications using the MERN Stack and strengthening my programming skills with Java and Data Structures & Algorithms.<br><br>I'm continuously learning modern web technologies, backend development, and clean coding practices while working on real-world projects. My goal is to become a skilled Software Development Engineer (SDE) by building impactful applications and contributing to innovative teams.<br><br>Currently, I'm focused on improving my DSA skills, developing scalable full-stack projects, and seeking SDE internships and entry-level software development opportunities.
 
+Portfolio :- https://portfolio-five-red-j2qbkiql8l.vercel.app/
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/tushar-patil) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tusharpatil200581@gmail.com) 
